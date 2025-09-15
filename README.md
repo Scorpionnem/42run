@@ -1,3 +1,5 @@
+This branch contains by first push of the project.
+
 42 Grade: 124/100 (Yes the max grade is 124 not 125 for some reason (in of June of 2025))
 
 A simple game inspired by Temple Run.
